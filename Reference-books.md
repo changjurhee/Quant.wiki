@@ -1,3 +1,6 @@
+* Fred Schwed's Where are the Customers' Yachts? A modern-day interpretation of an investment classic (Infinite Success) Kindle Edition
+  - https://www.amazon.com/Customers-modern-day-interpretation-investment-Infinite-ebook/dp/B00591WK5S/ref=sr_1_1?dchild=1&keywords=where+are+the+customer+yacht&qid=1623773045&s=digital-text&sr=1-1
+
 * Quantitative Equity Portfolio Management: An Active Approach to Portfolio Construction and Management (McGraw-Hill Library of Investment and Finance)
   - https://www.amazon.com/Quantitative-Equity-Portfolio-Management-Construction-ebook/dp/B000N2HBYI
 
