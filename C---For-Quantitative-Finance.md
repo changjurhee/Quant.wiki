@@ -1,3 +1,4 @@
+* Become Financially Independent Through Algorithmic Trading 
 * QSAlpha helps fill your strategy research pipeline, diversify your portfolio and improve your risk-adjusted returns for increased profitability.
   - https://www.quantstart.com/cpp-for-quantitative-finance-ebook/
   - https://www.quantstart.com/articles/topic/c/
