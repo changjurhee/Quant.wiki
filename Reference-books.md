@@ -12,5 +12,3 @@
 
 * Efficiently Inefficient: How Smart Money Invests and Market Prices Are Determined
   - https://www.amazon.com/Efficiently-Inefficient-Invests-Market-Determined/dp/0691166196
-
-* https://www.aqr.com/Insights/Research
