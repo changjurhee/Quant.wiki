@@ -1,1 +1,2 @@
 - Quant
+- https://ko.wikipedia.org/wiki/효율적_시장_가설
