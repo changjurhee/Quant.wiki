@@ -9,3 +9,6 @@
 
 * Quantitative Momentum: A Practitioner's Guide to Building a Momentum-Based Stock Selection System (Wiley Finance) 1st Edition
   - https://www.amazon.com/Quantitative-Momentum-Practitioners-Momentum-Based-Selection/dp/111923719X
+
+* Efficiently Inefficient: How Smart Money Invests and Market Prices Are Determined
+  - https://www.amazon.com/Efficiently-Inefficient-Invests-Market-Determined/dp/0691166196
