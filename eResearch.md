@@ -6,6 +6,8 @@
 - [Dividend Investor](https://dividendinvestor.com)
 - [Visual Capitalist](https://www.visualcapitalist.com)
 - [Yahoo Finance](https://yahoofinance.com)
+- [bloomberg](https://www.bloomberg.com/markets/economics)
+- [cnbc](https://www.cnbc.com/economy/)
 - [Statista](https://statista.com)
 - [SlickChart](https://slickcharts.com)
 - [Fred stlouisfed org](https://fred.stlouisfed.org)
