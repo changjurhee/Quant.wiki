@@ -7,3 +7,8 @@
 - [Fred stlouisfed org](https://fred.stlouisfed.org)
 - [novel investor sector performance](https://novelinvestor.com/sector-performance/)
 - [MSIC](https://msic.org)
+- [ETFdb.com](https://www.etf.com)
+  - ETF XLK / XLC / XLV / XLF
+  - [ETF EQL](https://alpsfunds.com)
+  - [Fidelity](https://fidelity.com) : money in the economic.
+  - [FactSet](https://factset.com) : market in the economic.
