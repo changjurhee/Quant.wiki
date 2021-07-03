@@ -1,4 +1,4 @@
-- [Fidelity](https://eresearch.fidelity.com)
+- [Fidelity](https://eresearch.fidelity.com/eresearch/markets_sectors/sectors/si_business_cycle.jhtml?tab=sibusiness)
 - [How The Economic Machine Works by Ray Dalio](https://youtu.be/PHe0bXAIuk0)
 - [Dividend Investor](https://dividendinvestor.com)
 - [Visual Capitalist](https://www.visualcapitalist.com)
