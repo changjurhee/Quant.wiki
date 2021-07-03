@@ -12,6 +12,7 @@
 - [MSIC](https://msic.org)
 - [ETFdb.com](https://www.etf.com)
   - ETF XLK / XLC / XLV / XLF
+    - [QQQ](https://www.etf.com/QQQ#overview)
   - [ETF EQL](https://alpsfunds.com)
   - [Fidelity](https://fidelity.com) : money in the economic.
   - [FactSet](https://www.factset.com) : market in the economic.
