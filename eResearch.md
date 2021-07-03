@@ -7,6 +7,7 @@
 - [Visual Capitalist](https://www.visualcapitalist.com)
 - [Yahoo Finance](https://yahoofinance.com)
 - [Statista](https://statista.com)
+- [SlickChart](https://slickcharts.com)
 - [Fred stlouisfed org](https://fred.stlouisfed.org)
 - [novel investor sector performance](https://novelinvestor.com/sector-performance/)
 - [MSIC](https://msic.org)
