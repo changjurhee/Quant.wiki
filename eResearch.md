@@ -11,4 +11,4 @@
   - ETF XLK / XLC / XLV / XLF
   - [ETF EQL](https://alpsfunds.com)
   - [Fidelity](https://fidelity.com) : money in the economic.
-  - [FactSet](https://factset.com) : market in the economic.
+  - [FactSet](https://www.factset.com) : market in the economic.
