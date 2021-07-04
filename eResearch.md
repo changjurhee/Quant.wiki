@@ -2,6 +2,7 @@
 # Derivatives Product
 # Stocks
 - [PortfolioVisualizer](https://www.portfoliovisualizer.com) for [BackTest](https://cran.r-project.org/web/packages/backtest/index.html)
+  - [youtube](https://youtube.com/JPsUmR_gbDC)
 - [tipRanks](https://www.tipranks.com)
 - [Finviz.com](https://finviz.com)
 - [Preferred Stock Channel](https://www.preferredstockchannel.com)
