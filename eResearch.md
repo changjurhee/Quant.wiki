@@ -13,6 +13,7 @@
 - [Fred stlouisfed org](https://fred.stlouisfed.org)
 - [novel investor sector performance](https://novelinvestor.com/sector-performance/)
 - [MSIC](https://msic.org)
+- [MacroTrend](https://www.macrotrends.net)
 - [etf](https://www.etf.com)
 - [etf channel](https://www.etfchannel.com)
 - [ETFdb.com](https://www.etfdb.com)
