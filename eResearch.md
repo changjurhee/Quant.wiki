@@ -1,6 +1,7 @@
 # Digital Currency
 # Derivatives Product
 # Stocks
+- [tipRanks](https://www.tipranks.com)
 - [Finviz.com](https://finviz.com)
 - [Preferred Stock Channel](https://www.preferredstockchannel.com)
 - [SeekingAlpha](https://seekingalpha.com)
