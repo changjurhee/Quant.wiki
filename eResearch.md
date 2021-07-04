@@ -1,7 +1,7 @@
 # Digital Currency
 # Derivatives Product
 # Stocks
-- [PortfolioVisualizer](https://www.portfoliovisualizer.com) for backtest
+- [PortfolioVisualizer](https://www.portfoliovisualizer.com) for [BackTest](https://cran.r-project.org/web/packages/backtest/index.html)
 - [tipRanks](https://www.tipranks.com)
 - [Finviz.com](https://finviz.com)
 - [Preferred Stock Channel](https://www.preferredstockchannel.com)
