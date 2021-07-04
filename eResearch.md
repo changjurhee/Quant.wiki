@@ -1,6 +1,7 @@
 # Digital Currency
 # Derivatives Product
 # Stocks
+- [Preferred Stock Channel](https://www.preferredstockchannel.com)
 - [SeekingAlpha](https://seekingalpha.com)
 - [stockrow](https://stockrow.com)
 - [Fidelity - Business Cycle](https://eresearch.fidelity.com/eresearch/markets_sectors/sectors/si_business_cycle.jhtml?tab=sibusiness)
