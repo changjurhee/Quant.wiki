@@ -1,3 +1,5 @@
 - Quant
 - https://ko.wikipedia.org/wiki/효율적_시장_가설
 - [40 trading term for beginner](https://stockstotrade.com/40-trading-terms-beginners-infographic/) : [for Korean](https://blog.naver.com/eunhasoohotel/221507005054)
+- [trading term - 1](https://aboutstock2.tistory.com/120)
+- [trading term - 2](https://aboutstock2.tistory.com/123)
