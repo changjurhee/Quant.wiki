@@ -4,7 +4,7 @@
 - Calendar
   - [Earning Whisper Calendar](https://www.earningswhispers.com/calendar)
   - [Alpha Street](https://news.alphastreet.com)
-  - [FOMC](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)
+  - [FOMC](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) : Interest Rates, Press Release 
 - [PortfolioVisualizer](https://www.portfoliovisualizer.com) for [BackTest](https://cran.r-project.org/web/packages/backtest/index.html)
   - [beginner - backtest manual](https://youtu.be/JPsUmR_gbDc)
 - [tipRanks](https://www.tipranks.com)
