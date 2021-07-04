@@ -2,8 +2,8 @@
 # Derivatives Product
 # Stocks
 - Calendar
-  - [Earning Whisper Calendar](https://www.earningswhispers.com/calendar)
-  - [Alpha Street](https://news.alphastreet.com)
+  - [Earning Whisper Calendar](https://www.earningswhispers.com/calendar) : [Earning guidance](https://en.wikipedia.org/wiki/Earnings_guidance)
+  - [Alpha Street](https://news.alphastreet.com) : [Infographics version](https://en.wikipedia.org/wiki/Infographic)
   - [FOMC](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) : Interest Rates, Press Release 
 - [PortfolioVisualizer](https://www.portfoliovisualizer.com) for [BackTest](https://cran.r-project.org/web/packages/backtest/index.html)
   - [beginner - backtest manual](https://youtu.be/JPsUmR_gbDc)
