@@ -1,10 +1,11 @@
 # Digital Currency
 # Derivatives Product
 # Stocks
-- Calendar
+- Buy Calendar
   - [Earning Whisper Calendar](https://www.earningswhispers.com/calendar) : [Earning guidance](https://en.wikipedia.org/wiki/Earnings_guidance)
   - [Alpha Street](https://news.alphastreet.com) : [Infographics version](https://en.wikipedia.org/wiki/Infographic)
   - [FOMC](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) : Interest Rates, Press Release 
+- Sell Calendar
 - [PortfolioVisualizer](https://www.portfoliovisualizer.com) for [BackTest](https://cran.r-project.org/web/packages/backtest/index.html)
   - [beginner - backtest manual](https://youtu.be/JPsUmR_gbDc)
 - [tipRanks](https://www.tipranks.com)
