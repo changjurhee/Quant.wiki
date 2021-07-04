@@ -1,2 +1,3 @@
 - Quant
 - https://ko.wikipedia.org/wiki/효율적_시장_가설
+- [40 trading term for beginner](https://stockstotrade.com/40-trading-terms-beginners-infographic/)
