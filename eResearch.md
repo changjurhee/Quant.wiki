@@ -1,40 +1,86 @@
 # Digital Currency
 # Derivatives Product
 # Stocks
-- Buy Calendar
+- Earning Guidance
+  - EDGAR
+  - BAMSEC
+- Calendar
   - [Earning Whisper Calendar](https://www.earningswhispers.com/calendar) : [Earning guidance](https://en.wikipedia.org/wiki/Earnings_guidance)
   - [Alpha Street](https://news.alphastreet.com) : [Infographics version](https://en.wikipedia.org/wiki/Infographic)
   - [FOMC](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) : Interest Rates, Press Release 
+  - [tipRanks](https://www.tipranks.com)
+    - [AAPL](https://www.tipranks.com/stocks/aapl/forecast), [MSFT](https://www.tipranks.com/stocks/msft/forecast), [NVDA](https://www.tipranks.com/stocks/nvda/forecast), [ISRG](https://www.tipranks.com/stocks/isrg/forecast), [CGNX](https://www.tipranks.com/stocks/cgnx/forecast)
+  - [Fidelity - Business Cycle](https://eresearch.fidelity.com/eresearch/markets_sectors/sectors/si_business_cycle.jhtml?tab=sibusiness)
+  - [Preferred Stock Channel](https://www.preferredstockchannel.com)
+    - [AAPL](https://www.preferredstockchannel.com/symbol/?symbol=aapl), [MSFT](https://www.preferredstockchannel.com/symbol/?symbol=msft),  [NVDA](https://www.preferredstockchannel.com/symbol/?symbol=nvda), [ISRG](https://www.preferredstockchannel.com/symbol/?symbol=isrg),  [CGNX](https://www.preferredstockchannel.com/symbol/?symbol=cgnx)
 - Sell Calendar
-- [PortfolioVisualizer](https://www.portfoliovisualizer.com) for [BackTest](https://cran.r-project.org/web/packages/backtest/index.html)
-  - [beginner - backtest manual](https://youtu.be/JPsUmR_gbDc)
-- [tipRanks](https://www.tipranks.com)
-  - [AAPL](https://www.tipranks.com/stocks/aapl/forecast), [MSFT](https://www.tipranks.com/stocks/msft/forecast), [NVDA](https://www.tipranks.com/stocks/nvda/forecast), [ISRG](https://www.tipranks.com/stocks/isrg/forecast), [CGNX](https://www.tipranks.com/stocks/cgnx/forecast)
-- [Finviz.com](https://finviz.com)
-- [Preferred Stock Channel](https://www.preferredstockchannel.com)
-  - [AAPL](https://www.preferredstockchannel.com/symbol/?symbol=aapl), [MSFT](https://www.preferredstockchannel.com/symbol/?symbol=msft),  [NVDA](https://www.preferredstockchannel.com/symbol/?symbol=nvda), [ISRG](https://www.preferredstockchannel.com/symbol/?symbol=isrg),  [CGNX](https://www.preferredstockchannel.com/symbol/?symbol=cgnx)
-- [SeekingAlpha](https://seekingalpha.com)
-  - [AAPL](https://seekingalpha.com/symbol/AAPL), [MSFT](https://seekingalpha.com/symbol/MSFT), [NVDA](https://seekingalpha.com/symbol/NVDA), [ISRG](https://seekingalpha.com/symbol/ISRG), [CGNX](https://seekingalpha.com/symbol/CGNX)
-- [stockrow](https://stockrow.com)
-  - [APPL](https://stockrow.com/AAPL/snapshots/summary), [MSFT](https://stockrow.com/MSFT/snapshots/summary), [NVDA](https://stockrow.com/NVDA/snapshots/summary), [ISRG](https://stockrow.com/ISRG/snapshots/summary), [CGNX](https://stockrow.com/CGNX/snapshots/summary)
-- [Fidelity - Business Cycle](https://eresearch.fidelity.com/eresearch/markets_sectors/sectors/si_business_cycle.jhtml?tab=sibusiness)
-- [How The Economic Machine Works by Ray Dalio](https://youtu.be/PHe0bXAIuk0)
-- [Dividend Investor](https://dividendinvestor.com)
-- [Visual Capitalist](https://www.visualcapitalist.com)
-- [Yahoo Finance](https://yahoofinance.com)
-- [Bloomberg](https://www.bloomberg.com/markets/economics)
-- [CNBC](https://www.cnbc.com/economy/)
-- [Statista](https://statista.com)
-- [SlickChart](https://slickcharts.com)
+- Portfolio
+  - [PortfolioVisualizer](https://www.portfoliovisualizer.com) for [BackTest](https://cran.r-project.org/web/packages/backtest/index.html)
+    - [beginner - backtest manual](https://youtu.be/JPsUmR_gbDc)
+  - [Gurufocus](https://www.gurufocus.com/new_index/)
+- Analysis
+  - [SeekingAlpha](https://seekingalpha.com)
+    - [AAPL](https://seekingalpha.com/symbol/AAPL), [MSFT](https://seekingalpha.com/symbol/MSFT), [NVDA](https://seekingalpha.com/symbol/NVDA), [ISRG](https://seekingalpha.com/symbol/ISRG), [CGNX](https://seekingalpha.com/symbol/CGNX)
+  - MarketScreener
+  - finbox
+  - TheMotleyFool
+  - VIC
+- Others
+  - [How The Economic Machine Works by Ray Dalio](https://youtu.be/PHe0bXAIuk0)
+  - TeleTrader
+  - US Energy Information Administration (EIA)
+  - Business Insider
+  - Gold Price USA
+  - NakedShort Report.com
+- Dividended
+ - [Dividend Investor](https://dividendinvestor.com)
+ - Dividend.com
+- Technical Analysis
+  - MorningStar
+  - Zachs
+  - StockChart
+  - Barchart
+- Search & Chart
+  - [Yahoo Finance](https://yahoofinance.com)
+  - [Statista](https://statista.com)
+  - [SlickChart](https://slickcharts.com)
+  - [Visual Capitalist](https://www.visualcapitalist.com)
+  - [Finviz.com](https://finviz.com)
+  - MarketBeat
+  - GoogleFinance
+  - Investing.com
+  - Benzinga
+  - Koyfin
+  - TradingView
+- Macro
+  - FRED
+  - Fed
+  - TradingEconomics
+- IPO
+  - Nasdaq IPO
+  - NYSE IPO
+  - SPAC Analytics
+  - SPAC Insider
+  - SPAC Research
+  - CB Insights
+- News & Business
+  - [Bloomberg](https://www.bloomberg.com/markets/economics)
+  - [CNBC](https://www.cnbc.com/economy/)
+  - [Market Watch](https://www.marketwatch.com)
+  - [CNN Business](https://edition.cnn.com/business)
 - [Fred stlouisfed org](https://fred.stlouisfed.org)
 - [novel investor sector performance](https://novelinvestor.com/sector-performance/)
 - [MSIC](https://msic.org)
-- [MacroTrend](https://www.macrotrends.net)
-- [etf](https://www.etf.com)
-- [etf channel](https://www.etfchannel.com)
-- [ETFdb.com](https://www.etfdb.com)
-  - ETF XLK / XLC / XLV / XLF
-    - [QQQ](https://www.etf.com/QQQ#overview) vs. [TQQQ](https://www.etf.com/TQQQ#overview) : [QQQ vs. TQQQ](https://finance.yahoo.com/chart/%5EIXIC#eyJpbnRlcnZhbCI6IndlZWsiLCJwZXJpb2RpY2l0eSI6MSwidGltZVVuaXQiOm51bGwsImNhbmRsZVdpZHRoIjo0LCJmbGlwcGVkIjpmYWxzZSwidm9sdW1lVW5kZXJsYXkiOnRydWUsImFkaiI6dHJ1ZSwiY3Jvc3NoYWlyIjp0cnVlLCJjaGFydFR5cGUiOiJsaW5lIiwiZXh0ZW5kZWQiOmZhbHNlLCJtYXJrZXRTZXNzaW9ucyI6e30sImFnZ3JlZ2F0aW9uVHlwZSI6Im9obGMiLCJjaGFydFNjYWxlIjoicGVyY2VudCIsInBhbmVscyI6eyJjaGFydCI6eyJwZXJjZW50IjoxLCJkaXNwbGF5IjoiXklYSUMiLCJjaGFydE5hbWUiOiJjaGFydCIsImluZGV4IjowLCJ5QXhpcyI6eyJuYW1lIjoiY2hhcnQiLCJwb3NpdGlvbiI6bnVsbH0sInlheGlzTEhTIjpbXSwieWF4aXNSSFMiOlsiY2hhcnQiLCLigIx2b2wgdW5kcuKAjCJdfX0sImxpbmVXaWR0aCI6Miwic3RyaXBlZEJhY2tncm91bmQiOnRydWUsImV2ZW50cyI6dHJ1ZSwiY29sb3IiOiIjMDA4MWYyIiwic3RyaXBlZEJhY2tncm91ZCI6dHJ1ZSwiZXZlbnRNYXAiOnsiY29ycG9yYXRlIjp7ImRpdnMiOnRydWUsInNwbGl0cyI6dHJ1ZX0sInNpZ0RldiI6e319LCJjdXN0b21SYW5nZSI6bnVsbCwic3ltYm9scyI6W3sic3ltYm9sIjoiXklYSUMiLCJzeW1ib2xPYmplY3QiOnsic3ltYm9sIjoiXklYSUMiLCJxdW90ZVR5cGUiOiJJTkRFWCIsImV4Y2hhbmdlVGltZVpvbmUiOiJBbWVyaWNhL05ld19Zb3JrIn0sInBlcmlvZGljaXR5IjoxLCJpbnRlcnZhbCI6IndlZWsiLCJ0aW1lVW5pdCI6bnVsbCwic2V0U3BhbiI6eyJtdWx0aXBsaWVyIjo1LCJiYXNlIjoieWVhciIsInBlcmlvZGljaXR5Ijp7InBlcmlvZCI6MSwiaW50ZXJ2YWwiOiJ3ZWVrIn19fSx7InN5bWJvbCI6IlFRUSIsInN5bWJvbE9iamVjdCI6eyJzeW1ib2wiOiJRUVEifSwicGVyaW9kaWNpdHkiOjEsImludGVydmFsIjoid2VlayIsInRpbWVVbml0IjpudWxsLCJzZXRTcGFuIjp7Im11bHRpcGxpZXIiOjUsImJhc2UiOiJ5ZWFyIiwicGVyaW9kaWNpdHkiOnsicGVyaW9kIjoxLCJpbnRlcnZhbCI6IndlZWsifX0sImlkIjoiUVFRIiwicGFyYW1ldGVycyI6eyJjb2xvciI6IiNmZmJkNzQiLCJ3aWR0aCI6MiwiaXNDb21wYXJpc29uIjp0cnVlLCJzaGFyZVlBeGlzIjp0cnVlLCJjaGFydE5hbWUiOiJjaGFydCIsInN5bWJvbE9iamVjdCI6eyJzeW1ib2wiOiJRUVEifSwicGFuZWwiOiJjaGFydCIsImZpbGxHYXBzIjpmYWxzZSwiYWN0aW9uIjoiYWRkLXNlcmllcyIsInN5bWJvbCI6IlFRUSIsImdhcERpc3BsYXlTdHlsZSI6InRyYW5zcGFyZW50IiwibmFtZSI6IlFRUSIsIm92ZXJDaGFydCI6dHJ1ZSwidXNlQ2hhcnRMZWdlbmQiOnRydWUsImhlaWdodFBlcmNlbnRhZ2UiOjAuNywib3BhY2l0eSI6MSwiaGlnaGxpZ2h0YWJsZSI6dHJ1ZSwidHlwZSI6ImxpbmUiLCJzdHlsZSI6InN0eF9saW5lX2NoYXJ0IiwiaGlnaGxpZ2h0IjpmYWxzZX19LHsic3ltYm9sIjoiVFFRUSIsInN5bWJvbE9iamVjdCI6eyJzeW1ib2wiOiJUUVFRIn0sInBlcmlvZGljaXR5IjoxLCJpbnRlcnZhbCI6IndlZWsiLCJ0aW1lVW5pdCI6bnVsbCwic2V0U3BhbiI6eyJtdWx0aXBsaWVyIjo1LCJiYXNlIjoieWVhciIsInBlcmlvZGljaXR5Ijp7InBlcmlvZCI6MSwiaW50ZXJ2YWwiOiJ3ZWVrIn19LCJpZCI6IlRRUVEiLCJwYXJhbWV0ZXJzIjp7ImNvbG9yIjoiI2ZmZTc4NiIsIndpZHRoIjoyLCJpc0NvbXBhcmlzb24iOnRydWUsInNoYXJlWUF4aXMiOnRydWUsImNoYXJ0TmFtZSI6ImNoYXJ0Iiwic3ltYm9sT2JqZWN0Ijp7InN5bWJvbCI6IlRRUVEifSwicGFuZWwiOiJjaGFydCIsImZpbGxHYXBzIjpmYWxzZSwiYWN0aW9uIjoiYWRkLXNlcmllcyIsInN5bWJvbCI6IlRRUVEiLCJnYXBEaXNwbGF5U3R5bGUiOiJ0cmFuc3BhcmVudCIsIm5hbWUiOiJUUVFRIiwib3ZlckNoYXJ0Ijp0cnVlLCJ1c2VDaGFydExlZ2VuZCI6dHJ1ZSwiaGVpZ2h0UGVyY2VudGFnZSI6MC43LCJvcGFjaXR5IjoxLCJoaWdobGlnaHRhYmxlIjp0cnVlLCJ0eXBlIjoibGluZSIsInN0eWxlIjoic3R4X2xpbmVfY2hhcnQiLCJoaWdobGlnaHQiOmZhbHNlfX1dLCJzdHVkaWVzIjp7IuKAjHZvbCB1bmRy4oCMIjp7InR5cGUiOiJ2b2wgdW5kciIsImlucHV0cyI6eyJpZCI6IuKAjHZvbCB1bmRy4oCMIiwiZGlzcGxheSI6IuKAjHZvbCB1bmRy4oCMIn0sIm91dHB1dHMiOnsiVXAgVm9sdW1lIjoiIzAwYjA2MSIsIkRvd24gVm9sdW1lIjoiI2ZmMzMzYSJ9LCJwYW5lbCI6ImNoYXJ0IiwicGFyYW1ldGVycyI6eyJ3aWR0aEZhY3RvciI6MC40NSwiY2hhcnROYW1lIjoiY2hhcnQiLCJwYW5lbE5hbWUiOiJjaGFydCJ9fX0sInNldFNwYW4iOnsibXVsdGlwbGllciI6NSwiYmFzZSI6InllYXIiLCJwZXJpb2RpY2l0eSI6eyJwZXJpb2QiOjEsImludGVydmFsIjoid2VlayJ9fX0-)
-  - [ETF EQL](https://alpsfunds.com)
-  - [Fidelity](https://fidelity.com) : money in the economic.
-  - [FactSet](https://www.factset.com) : market in the economic.
+- Screening & Financial Statements
+  - [stockrow](https://stockrow.com)
+    - [APPL](https://stockrow.com/AAPL/snapshots/summary), [MSFT](https://stockrow.com/MSFT/snapshots/summary), [NVDA](https://stockrow.com/NVDA/snapshots/summary), [ISRG](https://stockrow.com/ISRG/snapshots/summary), [CGNX](https://stockrow.com/CGNX/snapshots/summary)
+  - [MacroTrend](https://www.macrotrends.net)
+- ETF
+  - [etf](https://www.etf.com)
+  - [etf channel](https://www.etfchannel.com)
+  - [ETFdb.com](https://www.etfdb.com)
+    - ETF XLK / XLC / XLV / XLF
+      - [QQQ](https://www.etf.com/QQQ#overview) vs. [TQQQ](https://www.etf.com/TQQQ#overview) : [QQQ vs. TQQQ](https://finance.yahoo.com/chart/%5EIXIC#eyJpbnRlcnZhbCI6IndlZWsiLCJwZXJpb2RpY2l0eSI6MSwidGltZVVuaXQiOm51bGwsImNhbmRsZVdpZHRoIjo0LCJmbGlwcGVkIjpmYWxzZSwidm9sdW1lVW5kZXJsYXkiOnRydWUsImFkaiI6dHJ1ZSwiY3Jvc3NoYWlyIjp0cnVlLCJjaGFydFR5cGUiOiJsaW5lIiwiZXh0ZW5kZWQiOmZhbHNlLCJtYXJrZXRTZXNzaW9ucyI6e30sImFnZ3JlZ2F0aW9uVHlwZSI6Im9obGMiLCJjaGFydFNjYWxlIjoicGVyY2VudCIsInBhbmVscyI6eyJjaGFydCI6eyJwZXJjZW50IjoxLCJkaXNwbGF5IjoiXklYSUMiLCJjaGFydE5hbWUiOiJjaGFydCIsImluZGV4IjowLCJ5QXhpcyI6eyJuYW1lIjoiY2hhcnQiLCJwb3NpdGlvbiI6bnVsbH0sInlheGlzTEhTIjpbXSwieWF4aXNSSFMiOlsiY2hhcnQiLCLigIx2b2wgdW5kcuKAjCJdfX0sImxpbmVXaWR0aCI6Miwic3RyaXBlZEJhY2tncm91bmQiOnRydWUsImV2ZW50cyI6dHJ1ZSwiY29sb3IiOiIjMDA4MWYyIiwic3RyaXBlZEJhY2tncm91ZCI6dHJ1ZSwiZXZlbnRNYXAiOnsiY29ycG9yYXRlIjp7ImRpdnMiOnRydWUsInNwbGl0cyI6dHJ1ZX0sInNpZ0RldiI6e319LCJjdXN0b21SYW5nZSI6bnVsbCwic3ltYm9scyI6W3sic3ltYm9sIjoiXklYSUMiLCJzeW1ib2xPYmplY3QiOnsic3ltYm9sIjoiXklYSUMiLCJxdW90ZVR5cGUiOiJJTkRFWCIsImV4Y2hhbmdlVGltZVpvbmUiOiJBbWVyaWNhL05ld19Zb3JrIn0sInBlcmlvZGljaXR5IjoxLCJpbnRlcnZhbCI6IndlZWsiLCJ0aW1lVW5pdCI6bnVsbCwic2V0U3BhbiI6eyJtdWx0aXBsaWVyIjo1LCJiYXNlIjoieWVhciIsInBlcmlvZGljaXR5Ijp7InBlcmlvZCI6MSwiaW50ZXJ2YWwiOiJ3ZWVrIn19fSx7InN5bWJvbCI6IlFRUSIsInN5bWJvbE9iamVjdCI6eyJzeW1ib2wiOiJRUVEifSwicGVyaW9kaWNpdHkiOjEsImludGVydmFsIjoid2VlayIsInRpbWVVbml0IjpudWxsLCJzZXRTcGFuIjp7Im11bHRpcGxpZXIiOjUsImJhc2UiOiJ5ZWFyIiwicGVyaW9kaWNpdHkiOnsicGVyaW9kIjoxLCJpbnRlcnZhbCI6IndlZWsifX0sImlkIjoiUVFRIiwicGFyYW1ldGVycyI6eyJjb2xvciI6IiNmZmJkNzQiLCJ3aWR0aCI6MiwiaXNDb21wYXJpc29uIjp0cnVlLCJzaGFyZVlBeGlzIjp0cnVlLCJjaGFydE5hbWUiOiJjaGFydCIsInN5bWJvbE9iamVjdCI6eyJzeW1ib2wiOiJRUVEifSwicGFuZWwiOiJjaGFydCIsImZpbGxHYXBzIjpmYWxzZSwiYWN0aW9uIjoiYWRkLXNlcmllcyIsInN5bWJvbCI6IlFRUSIsImdhcERpc3BsYXlTdHlsZSI6InRyYW5zcGFyZW50IiwibmFtZSI6IlFRUSIsIm92ZXJDaGFydCI6dHJ1ZSwidXNlQ2hhcnRMZWdlbmQiOnRydWUsImhlaWdodFBlcmNlbnRhZ2UiOjAuNywib3BhY2l0eSI6MSwiaGlnaGxpZ2h0YWJsZSI6dHJ1ZSwidHlwZSI6ImxpbmUiLCJzdHlsZSI6InN0eF9saW5lX2NoYXJ0IiwiaGlnaGxpZ2h0IjpmYWxzZX19LHsic3ltYm9sIjoiVFFRUSIsInN5bWJvbE9iamVjdCI6eyJzeW1ib2wiOiJUUVFRIn0sInBlcmlvZGljaXR5IjoxLCJpbnRlcnZhbCI6IndlZWsiLCJ0aW1lVW5pdCI6bnVsbCwic2V0U3BhbiI6eyJtdWx0aXBsaWVyIjo1LCJiYXNlIjoieWVhciIsInBlcmlvZGljaXR5Ijp7InBlcmlvZCI6MSwiaW50ZXJ2YWwiOiJ3ZWVrIn19LCJpZCI6IlRRUVEiLCJwYXJhbWV0ZXJzIjp7ImNvbG9yIjoiI2ZmZTc4NiIsIndpZHRoIjoyLCJpc0NvbXBhcmlzb24iOnRydWUsInNoYXJlWUF4aXMiOnRydWUsImNoYXJ0TmFtZSI6ImNoYXJ0Iiwic3ltYm9sT2JqZWN0Ijp7InN5bWJvbCI6IlRRUVEifSwicGFuZWwiOiJjaGFydCIsImZpbGxHYXBzIjpmYWxzZSwiYWN0aW9uIjoiYWRkLXNlcmllcyIsInN5bWJvbCI6IlRRUVEiLCJnYXBEaXNwbGF5U3R5bGUiOiJ0cmFuc3BhcmVudCIsIm5hbWUiOiJUUVFRIiwib3ZlckNoYXJ0Ijp0cnVlLCJ1c2VDaGFydExlZ2VuZCI6dHJ1ZSwiaGVpZ2h0UGVyY2VudGFnZSI6MC43LCJvcGFjaXR5IjoxLCJoaWdobGlnaHRhYmxlIjp0cnVlLCJ0eXBlIjoibGluZSIsInN0eWxlIjoic3R4X2xpbmVfY2hhcnQiLCJoaWdobGlnaHQiOmZhbHNlfX1dLCJzdHVkaWVzIjp7IuKAjHZvbCB1bmRy4oCMIjp7InR5cGUiOiJ2b2wgdW5kciIsImlucHV0cyI6eyJpZCI6IuKAjHZvbCB1bmRy4oCMIiwiZGlzcGxheSI6IuKAjHZvbCB1bmRy4oCMIn0sIm91dHB1dHMiOnsiVXAgVm9sdW1lIjoiIzAwYjA2MSIsIkRvd24gVm9sdW1lIjoiI2ZmMzMzYSJ9LCJwYW5lbCI6ImNoYXJ0IiwicGFyYW1ldGVycyI6eyJ3aWR0aEZhY3RvciI6MC40NSwiY2hhcnROYW1lIjoiY2hhcnQiLCJwYW5lbE5hbWUiOiJjaGFydCJ9fX0sInNldFNwYW4iOnsibXVsdGlwbGllciI6NSwiYmFzZSI6InllYXIiLCJwZXJpb2RpY2l0eSI6eyJwZXJpb2QiOjEsImludGVydmFsIjoid2VlayJ9fX0-)
+    - [ETF EQL](https://alpsfunds.com)
+    - [Fidelity](https://fidelity.com) : money in the economic.
+    - [FactSet](https://www.factset.com) : market in the economic.
