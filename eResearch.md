@@ -33,8 +33,8 @@
   - Gold Price USA
   - NakedShort Report.com
 - Dividended
- - [Dividend Investor](https://dividendinvestor.com)
- - Dividend.com
+  - [Dividend Investor](https://dividendinvestor.com)
+  - Dividend.com
 - Technical Analysis
   - MorningStar
   - Zachs
