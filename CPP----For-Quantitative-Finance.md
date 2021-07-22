@@ -3,3 +3,5 @@
   - https://www.quantstart.com/cpp-for-quantitative-finance-ebook/
   - https://www.slideshare.net/linashuja/c-for-quantitative-finance
   - https://www.quantstart.com/articles/topic/c/
+* Youtube
+  - https://youtu.be/NeGO8lWDgyo
