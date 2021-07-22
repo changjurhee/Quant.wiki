@@ -8,3 +8,5 @@
   - https://www.youtube.com/watch?v=CU8xxGpbryY
   - https://youtu.be/ed2FWNWwE3I
   - https://youtu.be/kFQJNeQDDHA
+* Live
+  - https://youtu.be/dp8PhLsUcFE Bloomberg
