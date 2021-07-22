@@ -5,3 +5,4 @@
   - https://www.quantstart.com/articles/topic/c/
 * Youtube
   - https://youtu.be/NeGO8lWDgyo
+  - https://www.youtube.com/watch?v=CU8xxGpbryY
