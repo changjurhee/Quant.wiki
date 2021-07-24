@@ -25,4 +25,6 @@
   - [Markets Never Forget](http://www.yes24.com/Product/Goods/74407811)
   - [The Acquirer's Multiple](http://www.yes24.com/Product/Goods/97120226)
   - [The Intelligent Investor](http://www.yes24.com/Product/Goods/22791657)
+  - [The Little Book Of Market Myths](http://www.yes24.com/Product/Goods/9387942)
+  - [The Little Book Of Common Sense Investing](http://www.yes24.com/Product/Goods/71834029)
   
