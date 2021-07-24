@@ -12,3 +12,17 @@
 
 * Efficiently Inefficient: How Smart Money Invests and Market Prices Are Determined
   - https://www.amazon.com/Efficiently-Inefficient-Invests-Market-Determined/dp/0691166196
+
+* 번역본
+  - [One Up on Wall Street](http://www.yes24.com/Product/Goods/3286353)
+  - [Contrarian investment strategy in the next generation](http://www.yes24.com/Product/Goods/3430039)
+  - [Fooled by Randomness](http://www.yes24.com/Product/Goods/3799140)
+  - [SECURITY ANALYSIS](http://www.yes24.com/Product/Goods/4468070)
+  - [주식 말고 기업을 사라](http://www.yes24.com/Product/Goods/5203346)
+  - [Beat the Crowd: How You Can Out-Invest the Herd by Thinking Differently](http://www.yes24.com/Product/Goods/43282158) 
+  - [Super Stocks](http://www.yes24.com/Product/Goods/78506170)
+  - [The Little Book Of Market Myths](http://www.yes24.com/Product/Goods/97656985)
+  - [Markets Never Forget](http://www.yes24.com/Product/Goods/74407811)
+  - [The Acquirer's Multiple](http://www.yes24.com/Product/Goods/97120226)
+  - [The Intelligent Investor](http://www.yes24.com/Product/Goods/22791657)
+  
