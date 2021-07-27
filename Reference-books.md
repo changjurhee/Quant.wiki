@@ -13,6 +13,8 @@
 * Efficiently Inefficient: How Smart Money Invests and Market Prices Are Determined
   - https://www.amazon.com/Efficiently-Inefficient-Invests-Market-Determined/dp/0691166196
 
+* [Ben Graham Was a Quant](https://www.amazon.com/Ben-Graham-Was-Quant-Intelligent-ebook/dp/B004OC01CC/ref=sr_1_1?dchild=1&keywords=Ben+Graham+Was+a+Quant&qid=1627396934&s=digital-text&sr=1-1): Raising the IQ of the Intelligent Investor (Wiley Finance Book 600) 1st Edition, Kindle Edition
+
 * 번역본
   - [One Up on Wall Street](http://www.yes24.com/Product/Goods/3286353)
   - [Contrarian investment strategy in the next generation](http://www.yes24.com/Product/Goods/3430039)
