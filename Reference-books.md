@@ -1,3 +1,5 @@
+* [Thinking, Fast and Slow Paperback – April 2, 2013](https://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555)
+
 * [Security Analysis](https://www.amazon.com/Security-Analysis-Foreword-Buffett-Editions-ebook/dp/B0037JO5J8/ref=sr_1_1?dchild=1&keywords=SECURITY+ANALYSIS+Sixth+Edition&qid=1627397132&s=digital-text&sr=1-1): Sixth Edition, Foreword by Warren Buffett (Security Analysis Prior Editions) 6th Edition, Kindle Edition
 
 * Fred Schwed's Where are the Customers' Yachts? A modern-day interpretation of an investment classic (Infinite Success) Kindle Edition
