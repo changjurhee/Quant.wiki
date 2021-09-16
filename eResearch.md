@@ -17,6 +17,7 @@
   - [ICML](https://icml.cc) International Conference on Machine Learning : h5-index 171
     - [2020-announces-outstanding-paper-awards](https://syncedreview.com/2020/07/13/icml-2020-announces-outstanding-paper-awards/)
   - [NeurIPS](https://nips.cc) Neural Information Processing Systems : h5-index 198
+    - [neurips-2020-award](https://neuripsconf.medium.com/announcing-the-neurips-2020-award-recipients-73e4d3101537)
 # Digital Currency
 # Derivatives Product
 # Stocks
