@@ -13,6 +13,7 @@
     - [iclr-2021-outstanding-paper-awards](https://iclr-conf.medium.com/announcing-iclr-2021-outstanding-paper-awards-9ae0514734ab)
     - [2021-papers](https://openreview.net/group?id=ICLR.cc/2021/Conference)
   - [CVPR](https://cvpr2021.thecvf.com) IEEE International Conference on Computer Vision and Pattern Recognition  : h5-index 299
+    - [best-paper-award](https://cvpr2020.thecvf.com/node/817#best-paper-award)
   - [ICML](https://icml.cc) International Conference on Machine Learning : h5-index 171
   - [NeurIPS](https://nips.cc) Neural Information Processing Systems : h5-index 198
 # Digital Currency
