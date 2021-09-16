@@ -15,6 +15,7 @@
   - [CVPR](https://cvpr2021.thecvf.com) IEEE International Conference on Computer Vision and Pattern Recognition  : h5-index 299
     - [best-paper-award](https://cvpr2020.thecvf.com/node/817#best-paper-award)
   - [ICML](https://icml.cc) International Conference on Machine Learning : h5-index 171
+    - [2020-announces-outstanding-paper-awards](https://syncedreview.com/2020/07/13/icml-2020-announces-outstanding-paper-awards/)
   - [NeurIPS](https://nips.cc) Neural Information Processing Systems : h5-index 198
 # Digital Currency
 # Derivatives Product
