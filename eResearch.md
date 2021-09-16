@@ -18,6 +18,19 @@
     - [2020-announces-outstanding-paper-awards](https://syncedreview.com/2020/07/13/icml-2020-announces-outstanding-paper-awards/)
   - [NeurIPS](https://nips.cc) Neural Information Processing Systems : h5-index 198
     - [neurips-2020-award](https://neuripsconf.medium.com/announcing-the-neurips-2020-award-recipients-73e4d3101537)
+- 2021 Keyword for AI
+  - [Representation Learning](https://en.wikipedia.org/wiki/Feature_learning)
+  - [Graph Neural Network](https://towardsdatascience.com/an-introduction-to-graph-neural-network-gnn-for-analysing-structured-data-afce79f4cfdc)
+  - [Robustness](https://jerryzli.github.io/robust-ml-fall19.html)
+  - Self-supervised Learning
+  - [Transformer](https://papers.nips.cc/paper/7181-attention-is-all-you-need.pdf+&cd=3&hl=ko&ct=clnk&gl=kr&client=safarimer)
+  - Contrastive Learning
+  - Few Shot Learning
+  - Neural Architecture Search
+  - Adversarial Robustness
+  - Federated Learning
+  - Data Augmentation
+  - Continual Learning
 # Digital Currency
 # Derivatives Product
 # Stocks
