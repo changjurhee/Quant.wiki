@@ -22,9 +22,9 @@
   - [Representation Learning](https://en.wikipedia.org/wiki/Feature_learning)
   - [Graph Neural Network](https://towardsdatascience.com/an-introduction-to-graph-neural-network-gnn-for-analysing-structured-data-afce79f4cfdc)
   - [Robustness](https://jerryzli.github.io/robust-ml-fall19.html)
-  - Self-supervised Learning
+  - [Self-supervised Learning](https://lilianweng.github.io/lil-log/2019/11/10/self-supervised-learning.html)
   - [Transformer](https://papers.nips.cc/paper/7181-attention-is-all-you-need.pdf+&cd=3&hl=ko&ct=clnk&gl=kr&client=safarimer)
-  - Contrastive Learning
+  - [Contrastive Learning](https://lilianweng.github.io/lil-log/2021/05/31/contrastive-representation-learning.html)
   - Few Shot Learning
   - Neural Architecture Search
   - Adversarial Robustness
