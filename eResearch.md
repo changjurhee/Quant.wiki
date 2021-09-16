@@ -20,6 +20,7 @@
     - [neurips-2020-award](https://neuripsconf.medium.com/announcing-the-neurips-2020-award-recipients-73e4d3101537)
 - 2021 Keyword for AI
   - [Representation Learning](https://en.wikipedia.org/wiki/Feature_learning)
+    - [paperswithcode.com](https://paperswithcode.com/task/representation-learning)
   - [Graph Neural Network](https://towardsdatascience.com/an-introduction-to-graph-neural-network-gnn-for-analysing-structured-data-afce79f4cfdc)
   - [Robustness](https://jerryzli.github.io/robust-ml-fall19.html)
   - [Self-supervised Learning](https://lilianweng.github.io/lil-log/2019/11/10/self-supervised-learning.html)
@@ -27,10 +28,11 @@
   - [Contrastive Learning](https://lilianweng.github.io/lil-log/2021/05/31/contrastive-representation-learning.html)
   - [Few Shot Learning](https://medium.com/quick-code/understanding-few-shot-learning-in-machine-learning-bede251a0f67)
   - [Neural Architecture Search](https://openaccess.thecvf.com/content_ECCV_2018/papers/Chenxi_Liu_Progressive_Neural_Architecture_ECCV_2018_paper.pdf)
-  - Adversarial Robustness
-  - Federated Learning
-  - Data Augmentation
-  - Continual Learning
+  - [Adversarial Robustness](https://adversarial-ml-tutorial.org)
+  - [Federated Learning](https://ai.googleblog.com/2017/04/federated-learning-collaborative.html)
+  - [Data Augmentation](https://journalofbigdata.springeropen.com/articles/10.1186/s40537-019-0197-0)
+  - [Continual Learning](https://paperswithcode.com/task/continual-learning)
+- [SOTA](https://paperswithcode.com/sota)
 # Digital Currency
 # Derivatives Product
 # Stocks
