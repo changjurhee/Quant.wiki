@@ -25,7 +25,7 @@
   - [Self-supervised Learning](https://lilianweng.github.io/lil-log/2019/11/10/self-supervised-learning.html)
   - [Transformer](https://papers.nips.cc/paper/7181-attention-is-all-you-need.pdf+&cd=3&hl=ko&ct=clnk&gl=kr&client=safarimer)
   - [Contrastive Learning](https://lilianweng.github.io/lil-log/2021/05/31/contrastive-representation-learning.html)
-  - Few Shot Learning
+  - [Few Shot Learning](https://medium.com/quick-code/understanding-few-shot-learning-in-machine-learning-bede251a0f67)
   - Neural Architecture Search
   - Adversarial Robustness
   - Federated Learning
