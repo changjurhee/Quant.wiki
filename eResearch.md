@@ -7,6 +7,7 @@
   - [2017/01](https://ai.googleblog.com/2017/01/the-google-brain-team-looking-back-on.html)
 - Top AI Conference
   - [AAAI](https://aaai.org/Conferences/AAAI/aaai.php) conference on Artificial Intelligence : h5-index 126
+    - [AAAI-21/aaai-outstanding-and-distinguished-papers/](https://aaai.org/Conferences/AAAI-21/aaai-outstanding-and-distinguished-papers/)
   - [ICLR](https://iclr.cc) International Conference on Learning Representations : h5-index 203
   - [CVPR](https://cvpr2021.thecvf.com) IEEE International Conference on Computer Vision and Pattern Recognition  : h5-index 299
   - [ICML](https://icml.cc) International Conference on Machine Learning : h5-index 171
