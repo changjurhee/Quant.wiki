@@ -1,0 +1,1 @@
+- [WIPO AI Trend 2019](https://www.wipo.int/edocs/pubdocs/en/wipo_pub_1055.pdf)
