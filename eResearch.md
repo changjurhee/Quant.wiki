@@ -1,5 +1,5 @@
 # AI
-- [GoogleBlog](https://al.googleblog.com/2021/01/google-research-looking-back-at-2020.html)
+- [GoogleBlog](https://ai.googleblog.com/2021/01/google-research-looking-back-at-2020.html)
 # Digital Currency
 # Derivatives Product
 # Stocks
