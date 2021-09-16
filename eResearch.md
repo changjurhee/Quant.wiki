@@ -9,6 +9,7 @@
   - [AAAI](https://aaai.org/Conferences/AAAI/aaai.php) conference on Artificial Intelligence : h5-index 126
     - [AAAI-21/aaai-outstanding-and-distinguished-papers/](https://aaai.org/Conferences/AAAI-21/aaai-outstanding-and-distinguished-papers/)
   - [ICLR](https://iclr.cc) International Conference on Learning Representations : h5-index 203
+    - [iclr-2021-outstanding-paper-awards](https://iclr-conf.medium.com/announcing-iclr-2021-outstanding-paper-awards-9ae0514734ab)
   - [CVPR](https://cvpr2021.thecvf.com) IEEE International Conference on Computer Vision and Pattern Recognition  : h5-index 299
   - [ICML](https://icml.cc) International Conference on Machine Learning : h5-index 171
   - [NeurIPS](https://nips.cc) Neural Information Processing Systems : h5-index 198
