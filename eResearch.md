@@ -26,7 +26,7 @@
   - [Transformer](https://papers.nips.cc/paper/7181-attention-is-all-you-need.pdf+&cd=3&hl=ko&ct=clnk&gl=kr&client=safarimer)
   - [Contrastive Learning](https://lilianweng.github.io/lil-log/2021/05/31/contrastive-representation-learning.html)
   - [Few Shot Learning](https://medium.com/quick-code/understanding-few-shot-learning-in-machine-learning-bede251a0f67)
-  - Neural Architecture Search
+  - [Neural Architecture Search](https://openaccess.thecvf.com/content_ECCV_2018/papers/Chenxi_Liu_Progressive_Neural_Architecture_ECCV_2018_paper.pdf)
   - Adversarial Robustness
   - Federated Learning
   - Data Augmentation
