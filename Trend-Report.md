@@ -1,3 +1,5 @@
 - [WIPO AI Trend](https://www.wipo.int/tech_trends/en/artificial_intelligence/)
   - [2019 Report pdf](https://www.wipo.int/edocs/pubdocs/en/wipo_pub_1055.pdf)
 - [AI Index @Stanford](https://aiindex.stanford.edu/report/)
+- 2021 top trend ml
+  - 
