@@ -14,5 +14,5 @@
   - [2017/01](https://ai.googleblog.com/2017/01/the-google-brain-team-looking-back-on.html)
 - Ranking Series
   - [DB-Engine ranking](https://db-engines.com/en/ranking)
-  - [Tiobe](https://www.tiobe.com/tiobe-index/)
+  - [TIOBE](https://www.tiobe.com/tiobe-index/)
 - [VisualCapitalist](https://www.visualcapitalist.com)
