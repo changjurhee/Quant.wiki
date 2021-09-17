@@ -33,7 +33,7 @@
   - [Data Augmentation](https://journalofbigdata.springeropen.com/articles/10.1186/s40537-019-0197-0)
   - [Continual Learning](https://paperswithcode.com/task/continual-learning)
 - [SOTA](https://paperswithcode.com/sota)
-- AutoML
+- [AutoML](https://medium.com/daria-blog/automl-이란-무엇일까-1af227af2075) : MLOps
   - [auto-sklearn](https://automl.github.io/auto-sklearn)
   - [google](https://cloud.google.com/automl)
   - [MSFT](https://docs.microsoft.com/ko-kr/azure/machine-learning/service/concept-automated-ml)
