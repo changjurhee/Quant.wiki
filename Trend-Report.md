@@ -1,7 +1,8 @@
 - [WIPO AI Trend](https://www.wipo.int/tech_trends/en/artificial_intelligence/)
   - [2019 Report pdf](https://www.wipo.int/edocs/pubdocs/en/wipo_pub_1055.pdf)
 - [AI Index @Stanford](https://aiindex.stanford.edu/report/)
-- https://opendatascience.com/2021-top-trending-machine-learning-topics/
+- [Top Trending Machine Learning Topics](https://opendatascience.com/)
+  - [2021](https://opendatascience.com/2021-top-trending-machine-learning-topics/)
 - [The Data & AI Landscape](https://mattturck.com/)
   - [2020](https://mattturck.com/data2020/)
   - [2019](https://mattturck.com/data2019/)
