@@ -1,10 +1,4 @@
 # AI
-- [GoogleBlog-Looking-Back](https://ai.googleblog.com)
-  - [2021/01](https://ai.googleblog.com/2021/01/google-research-looking-back-at-2020.html)
-  - [2020/01](https://ai.googleblog.com/2020/01/google-research-looking-back-at-2019.html)
-  - [2019/01](https://ai.googleblog.com/2019/01/looking-back-at-googles-research.html) 
-  - [2018/01](https://ai.googleblog.com/2018/01/the-google-brain-team-looking-back-on.html)
-  - [2017/01](https://ai.googleblog.com/2017/01/the-google-brain-team-looking-back-on.html)
 - [Best Paper Awards since 1996](https://jeffhuang.com/best_paper_awards/)
 - Top AI Conference
   - [AAAI](https://aaai.org/Conferences/AAAI/aaai.php) conference on Artificial Intelligence : h5-index 126
