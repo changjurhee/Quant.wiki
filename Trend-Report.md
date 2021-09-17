@@ -12,4 +12,7 @@
   - [2019/01](https://ai.googleblog.com/2019/01/looking-back-at-googles-research.html) 
   - [2018/01](https://ai.googleblog.com/2018/01/the-google-brain-team-looking-back-on.html)
   - [2017/01](https://ai.googleblog.com/2017/01/the-google-brain-team-looking-back-on.html)
+- Ranking Series
+  - [DB-Engine ranking](https://db-engines.com/en/ranking)
+  - [Tiobe](https://www.tiobe.com/tiobe-index/)
 - [VisualCapitalist](https://www.visualcapitalist.com)
