@@ -2,3 +2,4 @@
   - [2019 Report pdf](https://www.wipo.int/edocs/pubdocs/en/wipo_pub_1055.pdf)
 - [AI Index @Stanford](https://aiindex.stanford.edu/report/)
 - https://opendatascience.com/2021-top-trending-machine-learning-topics/
+- [The Data & AI Landscape 2021](https://mattturck.com/data2020/)
