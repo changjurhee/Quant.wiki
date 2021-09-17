@@ -3,3 +3,4 @@
 - [AI Index @Stanford](https://aiindex.stanford.edu/report/)
 - https://opendatascience.com/2021-top-trending-machine-learning-topics/
 - [The Data & AI Landscape 2021](https://mattturck.com/data2020/)
+- [VisualCapitalist](https://www.visualcapitalist.com)
