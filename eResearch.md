@@ -32,6 +32,7 @@
   - [google](https://cloud.google.com/automl)
   - [MSFT](https://docs.microsoft.com/ko-kr/azure/machine-learning/service/concept-automated-ml)
 ## XAI
+- [Opportunities and Challenges in Explainable Artificial Intelligence (XAI): A Survey](https://arxiv.org/abs/2006.11371)
 # Digital Currency
 # Derivatives Product
 # Stocks
