@@ -32,7 +32,10 @@
   - [google](https://cloud.google.com/automl)
   - [MSFT](https://docs.microsoft.com/ko-kr/azure/machine-learning/service/concept-automated-ml)
 ## XAI
+- [Explainable Artificial Intelligence: Understanding, Visualizing and Interpreting Deep Learning Models](https://arxiv.org/abs/1708.08296)
+- [DARPA, Explainable Artificial Intelligence(XAI)](https://www.darpa.mil/attachments/DARPA-BAA-16-53.pdf)
 - [Opportunities and Challenges in Explainable Artificial Intelligence (XAI): A Survey](https://arxiv.org/abs/2006.11371)
+
 # Digital Currency
 # Derivatives Product
 # Stocks
