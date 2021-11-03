@@ -1,3 +1,8 @@
+# Alternative Data
+- [James Harris Simons](https://www.mathgenealogy.org/id.php?id=32049)
+  - [Renaissance Technologies](https://www.rentec.com)
+- [alternativedata.org](https://alternativedata.org/alternative-data/)
+
 # AI
 - [Best Paper Awards since 1996](https://jeffhuang.com/best_paper_awards/)
 - Top AI Conference
