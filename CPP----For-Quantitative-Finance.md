@@ -10,3 +10,6 @@
   - https://youtu.be/kFQJNeQDDHA
 * Live
   - [Bloomberg](https://youtu.be/dp8PhLsUcFE)
+* zip-open source
+  - [7-zip LZMA SDK](https://www.7-zip.org/sdk.html)
+  - [snappy](https://github.com/changjurhee/snappy)
