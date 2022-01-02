@@ -11,5 +11,5 @@
 * Live
   - [Bloomberg](https://youtu.be/dp8PhLsUcFE)
 * zip-open source
-  - [7-zip LZMA SDK](https://www.7-zip.org/sdk.html)
-  - [snappy](https://github.com/changjurhee/snappy)
+  - [7-zip LZMA SDK](https://www.7-zip.org/sdk.html) : The LZMA SDK provides the documentation, samples, header files, libraries, and tools you need to develop applications that use LZMA compression.
+  - [snappy](https://github.com/changjurhee/snappy) : Snappy, a fast compressor/decompressor.
