@@ -1,4 +1,4 @@
-- ECC (Elliptic Curves Cryptography), ECDH, ECDSA
+# ECC (Elliptic Curves Cryptography), ECDH, ECDSA
 
 | Name | Application |
 |---|---|
