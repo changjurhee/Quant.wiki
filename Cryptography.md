@@ -1,3 +1,21 @@
+# 대칭키 암호
+- 특징
+- 스트림암호, 블록암호(DES, AES), 운영모드
+- 대칭키 암호의 보안 강도
+# 공개키 암호
+- 특징
+- 기초 정수론
+- RSA, ECC 암호 알고리즘
+- Diffie-Hellman 키 분배 프로토콜
+- 공개키 암호의 보안강도
+# 해쉬함수, 전자서명
+- 해쉬함수의 특징 및 종류
+- 메시지 인증코드
+- 전자서명의 특징 및 종류
+# 인증
+- 인증서
+- 공개키 기반 구조 (PKI)
+- SSL/TLS
 # ECC (Elliptic Curves Cryptography), ECDH, ECDSA
 
 | Name | Application |
