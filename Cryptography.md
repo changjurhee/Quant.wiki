@@ -1,6 +1,7 @@
 # Cryptology
 - Kryptos
 - Cryptology, Cryptography, Cryptoanalysis
+- 기밀성, 무결성, 인증, 부인방지
 # 대칭키 암호
 - 특징
 - 스트림암호, 블록암호(DES, AES), 운영모드
