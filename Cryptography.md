@@ -9,6 +9,7 @@
   - confusion : substitution (DES, AES)
   - diffusion : transposition/permutation (DES)
 - 운영모드
+  - 암호화하고자 하는 평문이 블록 암호 알고리즘의 블록 길이로 처리된다고 만은 할 수 없음. 블록 간의 연간관계를 추가하는 방법.
 - 대칭키 암호의 보안 강도
 # 공개키 암호
 - 특징
