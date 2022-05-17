@@ -21,7 +21,17 @@
   - 해독 시간
 # 공개키 암호
 - 특징
+  - [Mathematics of Cryptography](https://youtu.be/uNzaMrcuTM0)
+  - https://www.taylorfrancis.com/books/mono/10.1201/9781351664110/introduction-number-theory-cryptography-james-kraft-lawrence-washington 
 - 기초 정수론
+  - 모듈러연산
+  - 합동
+  - 집합
+  - 역원, 항등원
+  - 오일러함수
+  - 오일러정리
+  - GCD
+  - Extended GCD
 - RSA, ECC 암호 알고리즘
 - Diffie-Hellman 키 분배 프로토콜
 - 공개키 암호의 보안강도
