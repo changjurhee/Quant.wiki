@@ -4,13 +4,21 @@
 - 기밀성, 무결성, 인증, 부인방지
 # 대칭키 암호
 - 특징
-- 스트림암호(LFSR), 
+- 스트림 암호(LFSR), 
 - 블록암호(DES, AES, 3DES, SEED)
   - confusion : substitution (DES, AES)
   - diffusion : transposition/permutation (DES)
-- 운영모드
+- 운영 모드
   - 암호화하고자 하는 평문이 블록 암호 알고리즘의 블록 길이로 처리된다고 만은 할 수 없음. 블록 간의 연간관계를 추가하는 방법.
+  - ECB (Electronic Codebook) : 반드시 사용하면 안되는 모드
+  - CBC (Cipher Block Chaining) : (사용) TLS 에서 주로 운영 중임. 
+  - CFB (Cipher Feedback) : 스트림 암호처럼 사용 가능 
+  - OFB (Output Feedback) : 스트림 암호처럼 사용 가능 
+  - CTR (Counter) : Nounce 초기값 (사용)
+  - GCM 
 - 대칭키 암호의 보안 강도
+  - 보안 강도 : 취약성을 찾기 위한 계산량
+  - 해독 시간
 # 공개키 암호
 - 특징
 - 기초 정수론
