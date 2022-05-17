@@ -21,8 +21,10 @@
   - 해독 시간
 # 공개키 암호
 - 특징
+- reference
   - [Mathematics of Cryptography](https://youtu.be/uNzaMrcuTM0)
   - http://gauss.ececs.uc.edu/Project4/Math/math.pdf
+  - https://youtu.be/xw9FajGdmh8
   - https://www.taylorfrancis.com/books/mono/10.1201/9781351664110/introduction-number-theory-cryptography-james-kraft-lawrence-washington 
 - 기초 정수론
   - 모듈러연산
