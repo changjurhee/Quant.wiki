@@ -1,0 +1,1 @@
+- [The Monuments Men: Allied Heroes, Nazi Thieves, and the Greatest Treasure Hunt in History](https://www.amazon.com/Monuments-Men-Thieves-Greatest-Treasure/dp/0316240079) Robert M. Edsel with Bret Witter
