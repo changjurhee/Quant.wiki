@@ -22,3 +22,4 @@ end
 end
 ```
 - reference : https://en.wikipedia.org/wiki/Gram%E2%80%93Schmidt_process
+- http://readwatchwrite.com/wp-content/uploads/2019/12/23_Screenplay_Hidden-Figures.pdf
