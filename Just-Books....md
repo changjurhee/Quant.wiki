@@ -4,3 +4,5 @@
   - ISBN-10 ‏ : ‎ 0316240079
   - ISBN-13 ‏ : ‎ 978-0316240079
   - https://www.metmuseum.org/toah/hd/ghnt/hd_ghnt.htm
+## Hidden Figures
+  - [Frenet–Serret formulas](https://en.wikipedia.org/wiki/Frenet%E2%80%93Serret_formulas) Using the [Gram–Schmidt process](https://en.wikipedia.org/wiki/Gram%E2%80%93Schmidt_process) : Orthogonalization algorithm, over Euclidean space coordination.
