@@ -21,3 +21,4 @@ for i = 2:k
 end
 end
 ```
+- reference : https://en.wikipedia.org/wiki/Gram%E2%80%93Schmidt_process
