@@ -33,14 +33,15 @@
   - [Continual Learning](https://paperswithcode.com/task/continual-learning)
 - [SOTA](https://paperswithcode.com/sota)
 - [AutoML](https://medium.com/daria-blog/automl-이란-무엇일까-1af227af2075) : [MLOps](https://medium.com/daria-blog/mlops-란-무엇일까-7ba8d9aae221)
-  - ToDo AutoML
+  - To Do Auto ML
     - define the task
     - select target Auto ML platform
     - select the [metrics](https://velog.io/@hyesoup/%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D-%ED%9A%8C%EA%B7%80-%EB%AA%A8%EB%8D%B8%EC%9D%98-%EC%84%B1%EB%8A%A5-%ED%8F%89%EA%B0%80-%EC%A7%80%ED%91%9C-MAE-MSE-RMSE-R-squred)
     - check time and resources
-  - [auto-sklearn](https://automl.github.io/auto-sklearn)
-  - [google](https://cloud.google.com/automl)
-  - [MSFT](https://docs.microsoft.com/ko-kr/azure/machine-learning/service/concept-automated-ml)
+  - Platform
+    - [auto-sklearn](https://automl.github.io/auto-sklearn)
+    - [google](https://cloud.google.com/automl)
+    - [MSFT](https://docs.microsoft.com/ko-kr/azure/machine-learning/service/concept-automated-ml)
 ## XAI
 - [Explainable Artificial Intelligence: Understanding, Visualizing and Interpreting Deep Learning Models](https://arxiv.org/abs/1708.08296)
 - [DARPA, Explainable Artificial Intelligence(XAI)](https://www.darpa.mil/attachments/DARPA-BAA-16-53.pdf)
