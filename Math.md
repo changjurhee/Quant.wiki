@@ -2,7 +2,8 @@
   - best books for topology
 - 미분기하
   - 선수과목 : 기하학, 해석학, 미분방정식, 선형대수, 위상수학
-- [수학과 전공 트리 출처](https://m.cafe.daum.net/hymt/2TXg/81?listURI=%2Fhymt%2F2TXg)
+- [수학과 전공 트리 출처](https://m.cafe.daum.net/hymt/2TXg/81?listURI=%2Fhymt%2F2TXg), 스크랩 원문 :
+[대학원입학준비위원회](https://cafe.daum.net/_c21_/bbs_read?grpid=80hu&fldid=HaE&datanum=3)
   - 미분적분학 (1학년)
   - 선향대수 (2학년) 
     - 이공계 모든 교과목의 기초다. 선수과목 없음.
